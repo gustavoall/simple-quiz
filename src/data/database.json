@@ -1,0 +1,159 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "image": "https://images.unsplash.com/photo-1736957764199-8b3f7b6c117d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "title": "Lesson 01 - Introdução à Programação",
+      "description": "Conceitos básicos de programação e lógica computacional.",
+      "questions": [
+        {
+          "id": 1,
+          "title": "O que é programação?",
+          "description": "Selecione a alternativa correta.",
+          "value": 10,
+          "alternatives": [
+            {
+              "id": 1,
+              "content": "Dar instruções a um computador para executar tarefas.",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "content": "Apenas usar softwares já existentes.",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "content": "Somente criar jogos.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1170&auto=format&fit=crop",
+      "title": "Lesson 02 - Variáveis e Tipos de Dados",
+      "description": "Entenda o conceito de variáveis e os principais tipos de dados.",
+      "questions": [
+        {
+          "id": 1,
+          "title": "O que é uma variável?",
+          "description": "Selecione a alternativa correta.",
+          "value": 10,
+          "alternatives": [
+            {
+              "id": 1,
+              "content": "Um espaço na memória para armazenar valores.",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "content": "Um erro de programação.",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "content": "Um tipo de função.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=1170&auto=format&fit=crop",
+      "title": "Lesson 03 - Estruturas de Controle",
+      "description": "Aprenda sobre condicionais e laços de repetição.",
+      "questions": [
+        {
+          "id": 1,
+          "title": "Qual estrutura é usada para repetir instruções?",
+          "description": "Selecione a alternativa correta.",
+          "value": 10,
+          "alternatives": [
+            {
+              "id": 1,
+              "content": "Laços de repetição (for, while).",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "content": "Estruturas condicionais (if/else).",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "content": "Declaração de variáveis.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "https://images.unsplash.com/photo-1605902711622-cfb43c4437b5?q=80&w=1170&auto=format&fit=crop",
+      "title": "Lesson 04 - Funções",
+      "description": "Definição e uso de funções para organizar código.",
+      "questions": [
+        {
+          "id": 1,
+          "title": "Para que servem as funções?",
+          "description": "Selecione a alternativa correta.",
+          "value": 10,
+          "alternatives": [
+            {
+              "id": 1,
+              "content": "Organizar e reutilizar blocos de código.",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "content": "Armazenar dados temporários.",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "content": "Executar o programa inteiro de uma vez.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1170&auto=format&fit=crop",
+      "title": "Lesson 05 - Estruturas de Dados",
+      "description": "Introdução a listas, filas, pilhas e dicionários.",
+      "questions": [
+        {
+          "id": 1,
+          "title": "Qual estrutura de dados mantém a ordem de inserção?",
+          "description": "Selecione a alternativa correta.",
+          "value": 10,
+          "alternatives": [
+            {
+              "id": 1,
+              "content": "Lista (array).",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "content": "Conjunto (set).",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "content": "Dicionário (map).",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
